@@ -75,7 +75,7 @@ pnpm verify                      # lint + format:check + typecheck + test
 ### 首次配置
 
 ```bash
-pnpm dlx wrangler secret put OSS_BACKENDS   # 写入路由与只读凭证
+npx --yes wrangler secret put OSS_BACKENDS   # 写入路由与只读凭证
 ```
 
 `ALLOWED_ORIGINS` 可在 Cloudflare Dashboard → Worker → Settings → Variables 配置，或在部署时通过 `--var` 覆盖。

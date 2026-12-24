@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "pnpm dlx wrangler dev",
-    "deploy": "pnpm dlx wrangler deploy",
+    "dev": "npx --yes wrangler dev",
+    "deploy": "npx --yes wrangler deploy",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "format": "oxfmt --write .",

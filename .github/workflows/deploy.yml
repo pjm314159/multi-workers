@@ -47,4 +47,4 @@ jobs:
           if [ -n "$ALLOWED_ORIGINS" ]; then
             args+=(--var "ALLOWED_ORIGINS:$ALLOWED_ORIGINS")
           fi
-          pnpm dlx wrangler deploy "${args[@]}"
+          npx --yes wrangler deploy "${args[@]}"
