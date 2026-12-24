@@ -1,0 +1,11 @@
+name = "multi-workers"
+main = "src/index.ts"
+compatibility_date = "2026-12-24"
+
+# 公开读域名/路由请在 Cloudflare Dashboard 或部署时配置（GitHub 仓库变量 WORKER_ROUTE）。
+# 注意：Cloudflare Cache API 需要自定义域名或 Route 才会生效，workers.dev 默认不缓存。
+
+[vars]
+ALLOWED_ORIGINS = ""
+CACHE_CONTROL = "public, max-age=31536000, immutable"
+ALLOWED_KEY_PREFIX = "images/local/"

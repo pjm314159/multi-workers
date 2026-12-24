@@ -1,0 +1,40 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "oxc", "unicorn", "import", "promise"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "pedantic": "warn",
+    "perf": "warn"
+  },
+  "rules": {
+    "typescript/no-explicit-any": "warn",
+    "typescript/no-unused-vars": "error",
+    "typescript/consistent-type-imports": ["error", { "fixStyle": "inline-type-imports" }],
+    "no-console": ["warn", { "allow": ["warn", "error"] }],
+    "no-debugger": "error",
+    "no-underscore-dangle": "off",
+    "no-inline-comments": "off",
+    "no-negated-condition": "off",
+    "max-lines": ["warn", { "max": 700, "skipComments": true, "skipBlankLines": true }],
+    "max-lines-per-function": [
+      "warn",
+      { "max": 500, "skipComments": true, "skipBlankLines": true }
+    ],
+    "eqeqeq": ["warn", "always", { "null": "ignore" }],
+    "max-classes-per-file": "off",
+    "import/no-unassigned-import": "off",
+    "import/no-named-as-default-member": "off",
+    "import/max-dependencies": "off",
+    "unicorn/no-useless-undefined": "off",
+    "unicorn/filename-case": "off",
+    "unicorn/no-null": "off",
+    "unicorn/prefer-module": "off",
+    "unicorn/no-array-reverse": "off",
+    "unicorn/explicit-length-check": "off",
+    "unicorn/no-negated-condition": "off",
+    "unicorn/prefer-number-coercion": "off",
+    "unicorn/no-useless-promise-resolve-reject": "off"
+  },
+  "ignorePatterns": ["node_modules/", "dist/", ".wrangler/"]
+}
